@@ -5,7 +5,7 @@ IP: `thelandmc.us.to`
 
 ---
 Features:
-- Alternate current changes some of the redstone update order logic and adds some optimization: [(link)](https://modrinth.com/mod/alternate-current)
+- Alternate current: [(link)](https://modrinth.com/mod/alternate-current) - changes some of the redstone update order logic and adds some optimization
 - Anti x-ray [(link)](https://modrinth.com/mod/anti-xray)
 - Armor stand editor: [(link)](https://modrinth.com/mod/armorstandeditor)
 - Axes are weapons: [(link)](https://modrinth.com/mod/axes-are-weapons)
