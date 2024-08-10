@@ -1,6 +1,6 @@
 # The Land - Minecraft 
 Server Wiki Documentation  
-Current minecraft **java** server version: `1.20.4`  
+Current minecraft **java** server version: `1.21.0`  
 IP: `thelandmc.us.to`
 
 ---
@@ -12,16 +12,24 @@ Datapacks:
   - Double shulker shells
   - Dragon drops
   - Fast leaf decay
+  - Husks drop sand
+  - Mini blocks
   - More mob heads
-  - Nether portal coords
   - Player head drops
   - Silence mobs
+  - Storm channeling
   - Track raw statistics
   - Track statistics
   - Unlock all recipes
   - Villager workstation highlights
+  - Wandering trades
 - Name formatting station: [(link)](https://www.curseforge.com/minecraft/customization/name-formatting-station-datapack)
-- Visible shulkerbox name: [(link)](https://www.planetminecraft.com/data-pack/visible-shulkerbox-name/)
+- BlazeandCave's advancements pack [(link)](https://modrinth.com/datapack/blazeandcaves-advancements-pack)
+- Deepcutting [(link)](https://modrinth.com/datapack/deepcutting)
+- Deepslayte [(link)](https://modrinth.com/datapack/deepslayte)
+- Horse boat [(link)](https://modrinth.com/datapack/horse-boat)
+- Named villagers [(link)](https://modrinth.com/datapack/named-villagers)
+- Villager leads [(link)](https://modrinth.com/datapack/fleeing-villager)
 
 Mods:
 - Alternate current: [(link)](https://modrinth.com/mod/alternate-current) - changes some of the redstone update order logic and adds some optimization
@@ -31,9 +39,12 @@ Mods:
 - Carpet [(link)](https://modrinth.com/mod/carpet) carpet-extra [(link)](https://modrinth.com/mod/carpet-extra) and carpet-fixes [(link)](https://modrinth.com/mod/carpet-fixes)
   - Movable block entities
 - Clumps [(link)](https://modrinth.com/mod/clumps)
-- Deepslate instamine [(link)](https://modrinth.com/mod/deepslate-instamine)
+- Deathlog [(link)](https://modrinth.com/mod/deathlog)
+- EMI [(link)](https://modrinth.com/mod/emi)
+- Image2map [(link)](https://modrinth.com/mod/image2map)
 - Perfect accuracy [(link)](https://modrinth.com/mod/perfect-accuracy)
-- Server hats [(link)](https://modrinth.com/mod/server-hats)
+- Everything as a hat [(link)](https://www.curseforge.com/minecraft/mc-mods/everything-as-a-hat)
 - Snowball and egg knock-back [(link)](https://modrinth.com/mod/snowball-and-egg-knockback)
 - Where-is-it [(link)](https://modrinth.com/mod/where-is-it)
+
 - *Plus various other under-the-hood admin tools and optimization mods :)
