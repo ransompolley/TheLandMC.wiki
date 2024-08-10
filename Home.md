@@ -46,5 +46,4 @@ Mods:
 - Everything as a hat [(link)](https://www.curseforge.com/minecraft/mc-mods/everything-as-a-hat)
 - Snowball and egg knock-back [(link)](https://modrinth.com/mod/snowball-and-egg-knockback)
 - Where-is-it [(link)](https://modrinth.com/mod/where-is-it)
-
 - *Plus various other under-the-hood admin tools and optimization mods :)
