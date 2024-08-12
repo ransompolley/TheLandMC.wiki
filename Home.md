@@ -30,6 +30,7 @@ Datapacks:
 - Horse boat [(link)](https://modrinth.com/datapack/horse-boat)
 - Named villagers [(link)](https://modrinth.com/datapack/named-villagers)
 - Villager leads [(link)](https://modrinth.com/datapack/fleeing-villager)
+- Hats on [(link)](https://modrinth.com/datapack/hats-on/versions)
 
 Mods:
 - Alternate current: [(link)](https://modrinth.com/mod/alternate-current) - changes some of the redstone update order logic and adds some optimization
@@ -43,7 +44,6 @@ Mods:
 - EMI [(link)](https://modrinth.com/mod/emi)
 - Image2map [(link)](https://modrinth.com/mod/image2map)
 - Perfect accuracy [(link)](https://modrinth.com/mod/perfect-accuracy)
-- Everything as a hat [(link)](https://www.curseforge.com/minecraft/mc-mods/everything-as-a-hat)
 - Snowball and egg knock-back [(link)](https://modrinth.com/mod/snowball-and-egg-knockback)
 - Where-is-it [(link)](https://modrinth.com/mod/where-is-it)
 - *Plus various other under-the-hood admin tools and optimization mods :)
