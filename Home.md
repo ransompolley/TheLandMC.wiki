@@ -3,9 +3,7 @@ Server Wiki Documentation
 Current minecraft **java** server version: `1.21.0`  
 IP: `thelandmc.us.to`
 
----
-
-Datapacks:
+# Datapacks:
 - Vanilla tweaks: [(link)](https://vanillatweaks.net/picker/datapacks/)
   - AFK display
   - Anti enderman grief
@@ -32,7 +30,7 @@ Datapacks:
 - Villager leads [(link)](https://modrinth.com/datapack/fleeing-villager)
 - Hats on [(link)](https://modrinth.com/datapack/hats-on/versions)
 
-Mods:
+# Mods:
 - Alternate current: [(link)](https://modrinth.com/mod/alternate-current) - changes some of the redstone update order logic and adds some optimization
 - Anti x-ray [(link)](https://modrinth.com/mod/anti-xray)
 - Armor stand editor: [(link)](https://modrinth.com/mod/armorstandeditor)
@@ -48,9 +46,9 @@ Mods:
 - Where-is-it [(link)](https://modrinth.com/mod/where-is-it)
 - *Plus various other under-the-hood admin tools and optimization mods :)
 
----
-
-Spawn Screenshots:
-![screenshot01](/assets/spawn-world-map.png)
-![screenshot02](/assets/spawn-wall-01.png)
-![screenshot03](/assets/spawn-wall-02.png)
+# Spawn Screenshots:  
+World map view of the full spawn area:  
+![screenshot01](https://raw.githubusercontent.com/ransompolley/TheLandMC/main/assets/spawn-world-map.png)  
+Screenshot examples of the walls and ladders at all four cardinal directions:  
+![screenshot02](https://raw.githubusercontent.com/ransompolley/TheLandMC/main/assets/spawn-wall-01.png)
+![screenshot03](https://raw.githubusercontent.com/ransompolley/TheLandMC/main/assets/spawn-wall-02.png)
