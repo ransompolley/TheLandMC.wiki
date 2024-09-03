@@ -29,6 +29,7 @@ IP: `thelandmc.us.to`
 - Named villagers [(link)](https://modrinth.com/datapack/named-villagers)
 - Villager leads [(link)](https://modrinth.com/datapack/fleeing-villager)
 - Hats on [(link)](https://modrinth.com/datapack/hats-on/versions)
+- Librarian's Balance [(link)](https://modrinth.com/datapack/librarians-balance)
 
 # Mods:
 - Alternate current: [(link)](https://modrinth.com/mod/alternate-current) - changes some of the redstone update order logic and adds some optimization
