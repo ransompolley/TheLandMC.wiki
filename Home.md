@@ -3,7 +3,7 @@ Server Wiki Documentation
 Current minecraft **java** server version: `1.21.6`  
 IP: `thelandmc.us.to`
 
-# Datapacks:
+# Datapacks
 - Vanilla tweaks: [(link)](https://vanillatweaks.net/picker/datapacks/)
   - AFK display
   - Anti enderman grief
@@ -33,7 +33,7 @@ IP: `thelandmc.us.to`
 - OmniCut [(link)](https://modrinth.com/datapack/omnicut-better-wood-stone-cutter)
 - Villager stats [(link)](https://modrinth.com/datapack/villager-stats)
 
-# Mods:
+# Mods
 - Alternate current: [(link)](https://modrinth.com/mod/alternate-current) - changes some of the redstone update order logic and adds some optimization
 - Anti x-ray [(link)](https://modrinth.com/mod/anti-xray)
 - Armor stand editor: [(link)](https://modrinth.com/mod/armorstandeditor)
@@ -57,7 +57,7 @@ IP: `thelandmc.us.to`
 - Snowball and egg knock-back [(link)](https://modrinth.com/mod/snowball-and-egg-knockback)
 - YetAnotherConfigLib
 
-# Spawn Screenshots:  
+# Spawn Screenshots  
 World map view of the full spawn area:  
 ![screenshot01](https://raw.githubusercontent.com/ransompolley/TheLandMC/main/assets/spawn-world-map.png)  
 Screenshot examples of the walls and ladders at all four cardinal directions:  
