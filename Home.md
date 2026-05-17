@@ -1,61 +1,71 @@
 # The Land - Minecraft 
 Server Wiki Documentation  
-Current minecraft **java** server version: `1.21.9`  
+Current minecraft **java** server version: `26.1`  
 IP: `thelandmc.us.to`
 
 # Datapacks
-- Vanilla tweaks: [(link)](https://vanillatweaks.net/picker/datapacks/)
-  - AFK display
-  - Anti enderman grief
-  - Bat membranes
-  - Double shulker shells
-  - Dragon drops
-  - Fast leaf decay
-  - Glass always drops
-  - Husks drop sand
-  - Mini blocks
-  - More effective tools
-  - Nether portal tools
-  - Painting picker
-  - Player head drops
-  - Silence mobs
-  - Silk touch budding amethyst
-  - Storm channeling
-  - Track raw statistics
-  - Track statistics
-  - Unlock all recipes
-  - Villager workstation highlights
-- Name formatting station: [(link)](https://www.curseforge.com/minecraft/customization/name-formatting-station-datapack)
-- BlazeandCave's advancements pack [(link)](https://modrinth.com/datapack/blazeandcaves-advancements-pack)
-- Horse boat [(link)](https://modrinth.com/datapack/horse-boat)
-- Leash villager [(link)](https://modrinth.com/datapack/leash-villager)
-- Hats on [(link)](https://modrinth.com/datapack/hats-on)
-- OmniCut [(link)](https://modrinth.com/datapack/omnicut-better-wood-stone-cutter)
-- Villager stats [(link)](https://modrinth.com/datapack/villager-stats)
+GoldFarmFixDP.zip
+OmniCut-1.88.1.zip
+blazeandcaves-advancements-pack-1.20.3.zip
+name_formatting_station_v2.9.zip
+sit-anywhere-v2.3.4.zip
+smartleads-1.1.0-datapack.zip
+vanillatweaks_crafting_2026-05-17.zip
+villager-nogo_v1.0.0-1.21.9.zip
+villager_stats-2.0.zip
+vt-afkdisplayv1.1.16(MC 26.1).zip
+vt-anti-enderman-grief-v1.1.16(MC 26.1).zip
+vt-anti-ghast-grief-v1.1.16(MC 26.1).zip
+vt-bat-membranes-v1.0.17(MC 26.1).zip
+vt-cauldron-concrete-v3.1.0-(MC 26.1).zip
+vt-cauldron-mud-v1.0.9(MC 26.1).zip
+vt-double-shulker-shells-v1.3.16(MC 26.1).zip
+vt-dragon-drops-v1.3.16(MC 26.1).zip
+vt-fast-leaf-decay-v2.0.21(MC 26.1).zip
+vt-glass-always-drops-v1.0.8(MC 26.1).zip
+vt-husks-drop-sand-v1.0.9(MC 26.1).zip
+vt-mini-blocks-v1.1.6(MC 26.1).zip
+vt-more-effective-tools-v1.0.10 (MC 26.1).zip
+vt-painting-picker-v1.1.3-(MC 26.1).zip
+vt-player-head-drops-v1.1.16(MC 26.1).zip
+vt-redstone-rotation-wrench-v2.0.1(MC 26.1).zip
+vt-silence-mobs-v1.2.10(MC 26.1).zip
+vt-silk-touch-budding-amethyst-v1.0.8(MC 26.1).zip
+vt-storm-channeling-v1.0.8(MC 26.1).zip
+vt-terracotta-rotation-wrench-v2.0.1(MC 26.1).zip
+vt-track-raw-statistics-v1.7.12(MC 26.1).zip
+vt-track-statistics-v1.1.18-(MC 26.1).zip
+vt-unlock-all-recipes-v2.0.17(MC 26.1).zip
+vt-villager-workstation-highlights-v1.1.16(MC 26.1).zip
+vt-wood-stripper-v1.0.0(MC 26.1).zip
+vt-xp-bottling-v1.1.17-(MC 26.1).zip
 
 # Mods
-- Alternate current: [(link)](https://modrinth.com/mod/alternate-current) - changes some of the redstone update order logic and adds some optimization
-- Anti x-ray [(link)](https://modrinth.com/mod/anti-xray)
-- Armor stand editor: [(link)](https://modrinth.com/mod/armorstandeditor)
-- Axes are weapons: [(link)](https://modrinth.com/mod/axes-are-weapons)
-- Carpet [(link)](https://modrinth.com/mod/carpet)
-- Carpet Extra [(link)](https://modrinth.com/mod/carpet-extra)
-  - Movable block entities
-- Cloth config API
-- Clumps [(link)](https://modrinth.com/mod/clumps)
-- Concurrent Chunk Management Engine [(link)](https://modrinth.com/mod/c2me-fabric)
-- Discord integration [(link)](https://modrinth.com/plugin/dcintegration)
-- Distant horizons [(link)](https://modrinth.com/mod/distanthorizons)
-- Entity culling [(link)](https://modrinth.com/mod/entityculling)
-- Fabric API
-- FerriteCore [(link)](https://modrinth.com/mod/ferrite-core)
-- Image2map [(link)](https://modrinth.com/mod/image2map)
-- Krypton [(link)](https://modrinth.com/mod/krypton)
-- Lithium [(link)](https://modrinth.com/mod/lithium)
-- Noisium [(link)](https://modrinth.com/mod/noisium)
-- Perfect accuracy [(link)](https://modrinth.com/mod/perfect-accuracy)
-- Snowball and egg knock-back [(link)](https://modrinth.com/mod/snowball-and-egg-knockback)
-- YetAnotherConfigLib
+26.1.0 (24 mods) on Fabric 26.1
+
+MR r0v8vy1s  Alternate Current
+MR Ef9ZREBZ  Armor Stand Editor
+MR 1jvt7RTc  Axes Are Weapons
+MR fALzjamp  Chunky
+MR 9s6osm5g  Cloth Config API
+MR qm9Jw8Jg  Clumps
+MR VSNURh3q  Concurrent Chunk Management Engine (Fabric)
+MR P7dR8mSH  Fabric API
+MR uXXizFIs  FerriteCore
+MR PaUMOeP0  I'm Fast
+MR 13RpG7dA  Image2Map
+MR k2GpuqyR  Instamine
+MR jrDKjZP7  Inv View
+MR fQEb0iXm  Krypton
+MR gvQqBUqZ  Lithium
+MR hasdd01q  NoisiumForked
+MR ochFsQSn  Perfect Accuracy
+MR C5TrjUEt  PulseNet
+MR Ps1zyz6x  ScalableLux
+MR fnvsJDlR  Server /hat
+MR l6YH9Als  spark
+MR 84zcagOb  Voxy Server Side                                                                                                      MR Kaux9SLz  Where Is It (Unofficial Port)
+MR 1eAoo2KR  YetAnotherConfigLib (YACL)
 
 # Spawn Screenshots  
 World map view of the full spawn area:  
