@@ -1,6 +1,6 @@
 # The Land - Minecraft 
 Server Wiki Documentation  
-Current minecraft **java** server version: `26.1`  
+Current minecraft **java** server version: `26.1.2`  
 IP: `thelandmc.us.to`
 
 # Datapacks
